@@ -14,6 +14,8 @@ const CONTACT_EMAIL = 'Kalphamike@mail.com';
 const WHATSAPP_URL = 'https://wa.me/250781975565?text=Hello%20MUGUNION';
 const WEBSITE_URL = 'https://kalinganiremichelange.com/';
 
+const publicAsset = (name) => `${import.meta.env.BASE_URL}assets/${name}`;
+
 const colours = [
   { name: 'Black', hex: '#2A2A2C' },
   { name: 'Blue', hex: '#123C86' },
@@ -289,9 +291,9 @@ export default function App() {
       <section className="poster-white" id="life">
         <div className="poster-wrap">
           <div className="life-grid rise">
-            <img src="/assets/hero-mug.jpg" width="1536" height="2048" alt="Handmade ceramic mug on a studio surface" loading="lazy" />
-            <img src="/assets/morning-table.jpg" width="1300" height="867" alt="Coffee on a sunlit wooden table" loading="lazy" />
-            <img src="/assets/footer-mug.jpg" width="1500" height="1125" alt="A row of handcrafted ceramic cups" loading="lazy" />
+            <img src={publicAsset('hero-mug.jpg')} width="1536" height="2048" alt="Handmade ceramic mug on a studio surface" loading="lazy" />
+            <img src={publicAsset('morning-table.jpg')} width="1300" height="867" alt="Coffee on a sunlit wooden table" loading="lazy" />
+            <img src={publicAsset('footer-mug.jpg')} width="1500" height="1125" alt="A row of handcrafted ceramic cups" loading="lazy" />
           </div>
           <p className="notes">
             PROTOTYPE NOTES: All printing, shipping, reservation, price and order details shown are illustrative. Final printing method, artwork, proof, minimum, setup, shipping and price would be confirmed separately. No orders or payments are taken on this page.
@@ -304,9 +306,9 @@ export default function App() {
         <div className="poster-wrap">
           <h2 className="section-label rise">From the workshop</h2>
           <div className="life-grid rise" style={{ marginTop: 24 }}>
-            <img src="/assets/clay-hands.jpg" width="1400" height="2101" alt="Hands shaping raw clay on a wheel" loading="lazy" />
-            <img src="/assets/kiln.jpg" width="1500" height="1000" alt="Pottery lined up for firing in a kiln" loading="lazy" />
-            <img src="/assets/atelier.jpg" width="1500" height="1000" alt="Raw clay vessels sequenced for baking" loading="lazy" />
+            <img src={publicAsset('clay-hands.jpg')} width="1400" height="2101" alt="Hands shaping raw clay on a wheel" loading="lazy" />
+            <img src={publicAsset('kiln.jpg')} width="1500" height="1000" alt="Pottery lined up for firing in a kiln" loading="lazy" />
+            <img src={publicAsset('atelier.jpg')} width="1500" height="1000" alt="Raw clay vessels sequenced for baking" loading="lazy" />
           </div>
         </div>
       </section>
