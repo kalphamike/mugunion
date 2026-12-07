@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+/* Type roles are loaded in index.html: Anton for display, Inter for text. */
+@theme {
+  --font-sans: 'Inter', Arial, sans-serif;
+  --font-display: 'Anton', Impact, sans-serif;
+  --color-ink: #161615;
+  --color-accent: #f4781e;
+}
+
+@layer base {
+  :root {
+    --ink: #161615;
+    --accent: #f4781e;
+    --ground: #ffffff;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', Arial, sans-serif;
+    color: var(--ink);
+    background-color: var(--ground);
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  p {
+    max-width: 64ch;
+  }
+
+  button,
+  a {
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+::selection {
+  background: var(--accent);
+  color: #fff;
+}
